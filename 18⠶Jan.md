@@ -18,6 +18,7 @@
 - [x] http://zverovich.net/2016/06/16/rst-vs-markdown.html
 - [ ] http://docutils.sourceforge.net/docs/ref/rst/roles.html
 - [ ] http://docutils.sourceforge.net/docs/ref/rst/directives.html
+- [ ] https://www.tidyverse.org/articles/2018/01/fs-1.0.0/
 
 ## 23
 
