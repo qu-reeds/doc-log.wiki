@@ -44,6 +44,10 @@
 - [ ] https://blog.mozilla.org/addons/2018/01/26/extensions-firefox-59/
 - [ ] https://developers.googleblog.com/2018/01/announcing-tensorflow-15.html
 
+## 27
+
+- [ ] https://nemethgergely.com/puppeteer-browser-automation/
+
 ## 28
 
 - [ ] https://blogs.msdn.microsoft.com/yizhang/2018/01/27/calling-c-functions-from-python-part-2-writing-cpython-extensions-using-pythonc-api/
