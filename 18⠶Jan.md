@@ -47,6 +47,7 @@
 ## 27
 
 - [ ] https://nemethgergely.com/puppeteer-browser-automation/
+- [ ] https://glyph.twistedmatrix.com/2016/08/attrs.html
 
 ## 28
 
