@@ -72,3 +72,8 @@
 ## 30
 
 - [ ] https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/guides/direct-message-migration
+
+## 31
+
+- [ ] https://spapas.github.io/2016/04/27/python-nested-list-comprehensions/
+- [ ] https://docs.python.org/3.5/library/itertools.html#itertools.combinations
