@@ -68,3 +68,7 @@
 - [ ] https://pyforms.readthedocs.io/en/v2.0/getting-started/the-basic/
 - [ ] https://docs.python.org/3/library/pathlib.html
 - [ ] http://veekaybee.github.io/2018/01/28/working-with-aws/
+
+## 30
+
+- [ ] https://developer.twitter.com/en/docs/direct-messages/sending-and-receiving/guides/direct-message-migration
