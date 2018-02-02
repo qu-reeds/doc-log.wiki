@@ -9,3 +9,7 @@
 - [ ] https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-show-id
 - [ ] https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/get-statuses-lookup
 - [ ] https://scotch.io/tutorials/build-a-tweet-bot-with-python
+
+## 2
+
+- [ ] https://zwischenzugs.com/2018/01/06/ten-things-i-wish-id-known-about-bash/
