@@ -13,3 +13,7 @@
 ## 2
 
 - [ ] https://zwischenzugs.com/2018/01/06/ten-things-i-wish-id-known-about-bash/
+
+## 3
+
+- [ ] https://docs.blender.org/manual/en/dev/editors/python_console.html
