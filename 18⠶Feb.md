@@ -16,5 +16,6 @@
 
 ## 3
 
+- [ ] https://docs.blender.org/api/blender_python_api_2_69_release/info_quickstart.html
 - [ ] https://docs.blender.org/manual/en/dev/editors/python_console.html
 - [ ] https://docs.blender.org/manual/en/dev/editors/3dview/navigate/camera_view.html
