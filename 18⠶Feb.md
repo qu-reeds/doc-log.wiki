@@ -24,3 +24,4 @@
 ## 4
 
 - [ ] https://tensorflow.rstudio.com/keras/
+- [ ] https://yutani.rbind.io/post/2017-10-06-gghighlight/
