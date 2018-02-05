@@ -25,3 +25,7 @@
 
 - [ ] https://tensorflow.rstudio.com/keras/
 - [ ] https://yutani.rbind.io/post/2017-10-06-gghighlight/
+
+## 5
+
+- [ ] https://medium.com/polyaxon/polyaxon-0-0-2-23964df6ef7e
