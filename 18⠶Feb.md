@@ -29,3 +29,7 @@
 ## 5
 
 - [ ] https://medium.com/polyaxon/polyaxon-0-0-2-23964df6ef7e
+
+## 7
+
+- [ ] https://docs.python.org/3/library/pathlib.html
