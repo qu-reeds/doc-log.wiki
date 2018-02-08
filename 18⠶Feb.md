@@ -33,3 +33,8 @@
 ## 7
 
 - [ ] https://docs.python.org/3/library/pathlib.html
+
+## 8
+
+- [ ] https://www.machinelearningplus.com/numpy-tutorial-part1-array-python-examples/
+- [ ] http://www.chillycon.com/ai/a-gentle-introduction-to-n-dimensional-arrays-in-python-with-numpy/
