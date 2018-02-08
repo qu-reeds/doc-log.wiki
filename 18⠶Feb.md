@@ -33,6 +33,7 @@
 ## 7
 
 - [ ] https://docs.python.org/3/library/pathlib.html
+- [ ] http://pbpython.com/pathlib-intro.html
 
 ## 8
 
