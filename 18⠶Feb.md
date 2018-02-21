@@ -43,3 +43,8 @@
 ## 16
 
 - [ ] https://docs.microsoft.com/en-us/azure/data-factory/update-machine-learning-models
+
+## 21
+
+- [ ] http://tidypredict.netlify.com/articles/ranger/
+  [`tw`](https://twitter.com/theotheredgar/status/966134978307416064)
