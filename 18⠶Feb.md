@@ -48,3 +48,7 @@
 
 - [ ] http://tidypredict.netlify.com/articles/ranger/
   [`tw`](https://twitter.com/theotheredgar/status/966134978307416064)
+
+## 22
+
+- [x] https://stackoverflow.com/questions/11536764/how-to-fix-attempted-relative-import-in-non-package-even-with-init-py#11537218
