@@ -58,3 +58,12 @@
 
 - [x] https://stackoverflow.com/questions/4370745/view-onto-a-numpy-array
 - [x] https://stackoverflow.com/a/945135
+
+## 24
+
+- [ ] https://docs.pylonsproject.org/projects/pyramid//en/latest/narr/resources.html#location-aware
+- [ ] https://stackoverflow.com/questions/25804455/pythonic-shortcut-syntax-sugar-for-nested-self-parent-parent#25805468
+
+## 26
+
+- [ ] https://stackoverflow.com/questions/6618002/python-property-versus-getters-and-setters
